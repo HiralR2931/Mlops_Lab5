@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+evidently_workspace/
+.DS_Store
+Lab1.ipynb
